@@ -11,8 +11,8 @@ import (
 	"strconv"
 )
 
-const ubootRev = "904d52b8cc8ae5e7983fc2a328a1fde200702c93"
-const ubootTS = 1797892690
+const ubootRev = "af98660d5964864feb70e7a7b5d963725e11c1fd"
+const ubootTS = 1798131249
 
 const (
 	uBootRepo = "https://github.com/u-boot/u-boot"
